@@ -55,6 +55,8 @@ badge1/
 │   └── Uncle Yers Root Depth Notebook.ipynb          # Snowflake Notebook
 └── app/
     └── streamlit_app.py                              # Interactive Streamlit App in Snowflake
+```
+
 🚀 Key Skills & Topics Covered
 Snowflake Architecture: Navigating databases, schemas, roles, stages, and virtual warehouses.
 
