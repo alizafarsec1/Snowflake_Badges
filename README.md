@@ -29,11 +29,35 @@ Welcome to my **Snowflake Data Engineering & Cloud Warehousing** repository! Her
 
 ---
 
-### 2. Upcoming Badges (In Progress)
+### 2. Badge 2: Collaboration, Marketplace & Cost Estimation (CMCW) ✅
+<p align="center">
+  <img src="badge2/certificates/snowflake_cmcw_badge.png" alt="Snowflake CMCW Badge 2" width="180"/>
+</p>
+
+<p align="center">
+  <a href="PASTE_BADGE_2_LINK_HERE">
+    <img src="https://img.shields.io/badge/Verify%20Credential-Accredible-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white" alt="Verify Badge 2"/>
+  </a>
+</p>
+
+- **Issued To:** Ali Zafar
+- **Platform:** Snowflake University
+- **Verification:** [View on Accredible](PASTE_BADGE_2_LINK_HERE)
+- **Project Files & SQL Scripts:** [Open `badge2/` Folder](badge2/)
+- **Study Notes:** [snowflake_cmcw_study_notes.pdf](badge2/notes/snowflake_cmcw_study_notes.pdf)
+- **Certificate PDF:** [snowflake_cmcw_certificate.pdf](badge2/certificates/snowflake_cmcw_certificate.pdf)
+
+<p align="center">
+  <img src="badge2/certificates/snowflake_cmcw_certificate.jpg" alt="Snowflake Badge 2 Certificate" width="80%"/>
+</p>
+
+---
+
+### 3. Badges Progress Tracker
 | Badge | Workshop Name | Status | Folder |
 | :--- | :--- | :--- | :--- |
 | **Badge 1** | Hands-On Essentials: Data Warehousing Workshop (DWW) | ✅ Completed | [`badge1/`](badge1/) |
-| **Badge 2** | Collaboration, Marketplace & Cost Estimation (CMCW) | ⏳ Upcoming | — |
+| **Badge 2** | Collaboration, Marketplace & Cost Estimation (CMCW) | ✅ Completed | [`badge2/`](badge2/) |
 | **Badge 3** | Data Application Builders Workshop (DABW) | ⏳ Upcoming | — |
 | **Badge 4** | Data Lake Workshop (DLKW) | ⏳ Upcoming | — |
 | **Badge 5** | Data Engineering Workshop (DNGW) | ⏳ Upcoming | — |
@@ -45,13 +69,21 @@ Welcome to my **Snowflake Data Engineering & Cloud Warehousing** repository! Her
 ```text
 Snowflak/
 ├── README.md                  # Master showcase of all Snowflake badges & certifications
-└── badge1/                    # Hands-On Essentials: Data Warehousing Workshop
+├── badge1/                    # Hands-On Essentials: Data Warehousing Workshop (DWW)
+│   ├── README.md
+│   ├── certificates/          # Official badge PNG, certificate JPG & PDF
+│   ├── sql/                   # Workshop SQL scripts
+│   ├── data/                  # CSV, TSV, TXT & JSON datasets
+│   ├── notebooks/             # Snowflake Jupyter Notebook
+│   └── app/                   # Streamlit app code
+└── badge2/                    # Collaboration, Marketplace & Cost Estimation (CMCW)
     ├── README.md
     ├── certificates/          # Official badge PNG, certificate JPG & PDF
-    ├── sql/                   # Workshop SQL scripts
-    ├── data/                  # CSV, TSV, TXT & JSON datasets
-    ├── notebooks/             # Snowflake Jupyter Notebook
-    └── app/                   # Streamlit app code
+    ├── notes/                 # Complete study notes PDF
+    └── sql/                   # Workshop SQL scripts (Lessons 1, 2, 4, 5, 6, 8)
+```
+
+
 🛠️ Core Skills Demonstrated
 Snowflake Architecture (Databases, Schemas, Stages, Virtual Warehouses)
 
@@ -59,9 +91,13 @@ Structured & Semi-Structured Data Ingestion (CSV, TSV, Pipe-delimited TXT, JSON)
 
 Querying Nested JSON with VARIANT & Dot Notation
 
+Data Sharing, Collaboration & Marketplace Workflows
+
+Data Enrichment & MERGE Operations (VIN slicing, multi-table joins, COUNT_IF diagnostics)
+
 Snowflake Notebooks & Streamlit Apps
 
-Automated DORA Grading Validation
+Automated DORA Grading Validation (DWW & CMCW)
 
 📬 Connect
 GitHub: @alizafarsec1
